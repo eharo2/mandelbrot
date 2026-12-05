@@ -29,7 +29,7 @@ struct TouchPad: View {
                         // Add draw lines
                         addDrawLinesFromResult(result, in: geometry)
                         // Add Shapes
-                        addShapesForResult(result, in: geometry)
+//                        addShapesForResult(result, in: geometry)
                         // If contained add to map
                         addPointToMap0(result: result, in: geometry)
                         addPointToMap1(result: result, in: geometry)

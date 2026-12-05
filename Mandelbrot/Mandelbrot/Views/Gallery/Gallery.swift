@@ -16,7 +16,7 @@ struct Gallery: View {
     @State var presentGuide = false
     
     var body: some View {
-        NavigationView {
+        // NavigationView {
             VStack {
                 ZStack {
                     PanelBase(index: self.$index)
@@ -29,11 +29,11 @@ struct Gallery: View {
             .foregroundColor(Color.black)
             .background(Color(white: 0.92))
             .cornerRadius(10)
-        }
-        .sheet(isPresented: $presentGuide, onDismiss: {
-            self.presentGuide = false
-        }, content: { () -> ColorPicker in
-            ColorPicker(presentGuide: self.$presentGuide)
-        })
+        // }
+//        .sheet(isPresented: $presentGuide, onDismiss: {
+//            self.presentGuide = false
+//        }, content: { () -> ColorPicker in
+//            ColorPicker(presentGuide: self.$presentGuide)
+//        })
     }
 }

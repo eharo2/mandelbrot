@@ -13,7 +13,7 @@ struct MapView: View {
 
     var body: some View {
         ZStack {
-            submapView(dotMaps[0], color: .white)  // Points in Set. Green/Red circle
+            submapView(dotMaps[0], color: .blue)   // Points in Set. Green/Red circle
             submapView(dotMaps[1], color: .cyan)   // Yellow dots in axis
             submapView(dotMaps[2], color: .orange) // ?
             submapView(dotMaps[3], color: .green)  // Green dots in axis

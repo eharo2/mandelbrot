@@ -15,6 +15,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Plane(iterations: $iterations, dotMaps: $dotMaps)
+                .border(.red)
             Gallery(iterations: $iterations, map0Dots: $dotMaps[0])
         }
     }

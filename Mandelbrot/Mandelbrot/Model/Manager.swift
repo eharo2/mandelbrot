@@ -93,7 +93,7 @@ class Manager: NSObject {
         if count < 190 || final.count == 1 {
             shapePoints.removeAll()
         } else {
-            print("POINTS: \(final.count)")
+            print("Mandelbrot mode - POINTS: \(final.count)")
         }
 
         //
